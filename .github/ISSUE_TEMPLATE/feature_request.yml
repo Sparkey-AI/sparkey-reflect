@@ -1,0 +1,21 @@
+name: Feature request
+description: Suggest a new analyzer, insight or option
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What you want to learn about your sessions
+      description: The question you could not answer with Reflect today.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: A new dimension, a change to a score, a new output format, or support for another coding assistant.
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Research or examples
+      description: Links to research or concrete session patterns that support the change, if any.

@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/Sparkey-AI/sparkey-reflect/security/advisories/new
+    about: Please report security problems privately.
+  - name: Sparkey AI for teams
+    url: https://sparkey.ai
+    about: The management system for software engineering leaders.
