@@ -1,4 +1,5 @@
 ---
+description: Analyze your recent AI coding sessions and get personalized coaching insights
 argument-hint: daily | weekly | monthly | full | deep-dive <skill> | update-rules
 ---
 

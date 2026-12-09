@@ -1,7 +1,7 @@
 [project]
 name = "sparkey-reflect"
 version = "0.1.1"
-description = "AI coding advisor — analyzes your AI coding sessions and generates coaching insights"
+description = "AI coding advisor: analyzes your AI coding sessions locally, scores 7 dimensions and generates coaching insights"
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.11"
@@ -9,18 +9,25 @@ authors = [
     { name = "Sparkey AI", email = "admin@sparkey.ai" },
 ]
 keywords = [
-    "ai", "coding", "advisor", "claude", "copilot", "cursor", "developer-tools",
-    "productivity", "efficiency", "rule-files", "skills", "system-prompt", "learning",
+    "ai", "coding", "advisor", "claude", "claude-code", "claude-code-plugin",
+    "copilot", "cursor", "ai-coding", "coding-assistant", "developer-tools",
+    "developer-productivity", "prompt-engineering", "productivity", "efficiency",
+    "rule-files", "skills", "system-prompt", "learning", "cli",
 ]
 classifiers = [
     "Development Status :: 4 - Beta",
+    "Environment :: Console",
     "Intended Audience :: Developers",
     "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development",
     "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Utilities",
 ]
 dependencies = [
     "click>=8.0",
@@ -34,8 +41,10 @@ dev = [
 
 [project.urls]
 Homepage = "https://sparkey.ai"
-Repository = "https://github.com/sparkey-ai/sparkey-reflect"
-Issues = "https://github.com/sparkey-ai/sparkey-reflect/issues"
+Documentation = "https://github.com/Sparkey-AI/sparkey-reflect#readme"
+Repository = "https://github.com/Sparkey-AI/sparkey-reflect"
+Issues = "https://github.com/Sparkey-AI/sparkey-reflect/issues"
+Security = "https://github.com/Sparkey-AI/sparkey-reflect/blob/main/SECURITY.md"
 
 [project.scripts]
 sparkey-reflect = "sparkey_reflect.cli:cli"
