@@ -16,10 +16,10 @@ Or, inside Claude Code: `/plugin marketplace add Sparkey-AI/sparkey-reflect`, th
 
 ## Runs locally: nothing is sent to Sparkey
 
-- Reflect reads the session logs your coding assistant already keeps on disk (for Claude Code, `~/.claude/projects`), and the rule files in your workspace (such as `CLAUDE.md`).
+- Reflect reads the session logs your coding assistant already keeps on disk (for Claude Code, `~/.claude/projects`), the rule and configuration files in your workspace (such as `CLAUDE.md`, `.claude/settings.json` and `.mcp.json`), your user-level Claude settings (`~/.claude/settings.json` and `~/.claude.json`), and the memory files Claude Code keeps for your projects.
 - All scoring runs on your machine. Results and trends are stored in a local SQLite file at `~/.sparkey/reflect/reflect.db`.
 - Reflect has no telemetry, no account and no Sparkey server. With `--no-llm`, no data leaves your machine.
-- The written coaching insights are produced by the model you already use, under your own account: the plugin passes the extracted session data to your current Claude Code session, and the CLI (without `--no-llm`) calls your local `claude` command.
+- The written coaching insights are produced by the model you already use, under your own account: the plugin passes the extracted session data to your current Claude Code session, and the CLI (without `--no-llm`) calls your local `claude` command. That data includes up to 3,000 characters of each rule, configuration and memory file listed above, as written. If any of those files hold credentials or other secrets, run with `--no-llm`.
 
 ## Install
 

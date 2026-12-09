@@ -1,6 +1,6 @@
 # Sparkey Reflect plugin for Claude Code
 
-Sparkey Reflect analyzes your recent Claude Code sessions, scores how you work with the assistant (prompt quality, conversation flow, context management, tool usage, rule file quality, session patterns and outcomes), and turns the scores into personalized coaching insights.
+Sparkey Reflect analyzes your recent Claude Code sessions, scores how you work with the assistant on five dimensions (prompt quality, conversation flow, context management, session patterns and rule file quality), and turns the scores into personalized coaching insights.
 
 ## Install
 
@@ -21,8 +21,8 @@ Sparkey Reflect analyzes your recent Claude Code sessions, scores how you work w
 ## What it runs and what it sends
 
 - On first run, the command installs the open-source `sparkey-reflect` Python package from PyPI with `pip` if it is not already installed. It requires Python 3.11 or newer.
-- It runs `python -m sparkey_reflect analyze` locally. That reads the Claude Code session logs in `~/.claude/projects` and the rule files in your workspace, scores them on your machine, and stores results in `~/.sparkey/reflect/reflect.db`.
-- The extracted session data is passed to your current Claude Code session, which writes the report. The plugin sends nothing to Sparkey and has no telemetry.
+- It runs `python -m sparkey_reflect analyze` locally. That reads the Claude Code session logs in `~/.claude/projects`, the rule and configuration files in your workspace (such as `CLAUDE.md`, `.claude/settings.json` and `.mcp.json`), your user-level Claude settings (`~/.claude/settings.json` and `~/.claude.json`) and your projects' memory files, scores them on your machine, and stores results in `~/.sparkey/reflect/reflect.db`.
+- The extracted session data, including up to 3,000 characters of each of those rule, configuration and memory files as written, is passed to your current Claude Code session, which writes the report. Check those files for credentials first. The plugin sends nothing to Sparkey and has no telemetry.
 - `update-rules` shows proposed edits to `CLAUDE.md` and asks before applying them.
 
 Source, full documentation and license (MIT): https://github.com/Sparkey-AI/sparkey-reflect
