@@ -1,0 +1,42 @@
+name: Bug report
+description: Something in Sparkey Reflect does not work as documented
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Do not paste session content or file paths you would not share publicly. Security problems go to SECURITY.md instead.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you ran, what you expected, and what you got.
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command and output
+      description: The exact command (CLI or /sparkey:reflect) and the error or output, with private details removed.
+      render: shell
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: sparkey-reflect version
+      description: Output of `pip show sparkey-reflect | grep Version`
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: OS, Python version and coding assistant version
+      placeholder: macOS 15, Python 3.12, Claude Code 2.x
+    validations:
+      required: true
+  - type: textarea
+    id: status
+    attributes:
+      label: Output of `sparkey-reflect status`
+      render: shell
