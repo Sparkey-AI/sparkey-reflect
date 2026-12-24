@@ -30,7 +30,7 @@ classifiers = [
     "Topic :: Utilities",
 ]
 dependencies = [
-    "click>=8.0",
+    "click>=8.5.1",
     "pydantic>=2.0",
 ]
 
